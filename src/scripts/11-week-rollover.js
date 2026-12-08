@@ -1,2 +1,0 @@
-
-(function(){let last=weekKey();const check=()=>{if(globalThis.MeuTreinoStartupPending||clockUnsafe110())return;const current=weekKey();if(current!==last){const ui=globalThis.MeuTreinoWorkoutUI;if(ui?.active){if(ui.busy)return;ui.route('refreshWeeklyPlan',null,()=>{last=current;});return;}last=current;if(recordWeeklyPlan(state))save();render();}};setInterval(check,10000);window.addEventListener("pageshow",check);document.addEventListener("visibilitychange",()=>{if(!document.hidden)check();});})();

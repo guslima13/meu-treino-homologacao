@@ -1,5 +1,0 @@
-
-/* Remove apenas o realce nativo de toque do navegador, sem afetar foco ou estados ativos. */
-html, body, *, *::before, *::after {
-  -webkit-tap-highlight-color: transparent !important;
-}
